@@ -26,12 +26,12 @@ jobs:
     steps:
 
     - name: Checkout check-translations action
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         path: action
 
     - name: Checkout repository to be checked
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: ${{ matrix.repo }}
         path: test-repo
